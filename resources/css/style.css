@@ -1,0 +1,140 @@
+html, body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body > .container {
+  flex: 1;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #f8f9fa !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffeb3b !important;
+}
+
+.card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h2, h3, h5 {
+  color: #182848;
+  font-weight: 700;
+}
+
+h2.text-center {
+  border-bottom: 3px solid #4b6cb7;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #5b7dd4, #243b73);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(90deg, #ff5858, #f09819);
+  border: none;
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: #4b6cb7;
+  box-shadow: 0 0 0 3px rgba(75,108,183,0.15);
+}
+
+.search-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.table thead {
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: #fff;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.footer {
+  background: linear-gradient(90deg, #182848, #4b6cb7);
+  color: #fff;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.auth-card {
+  width: 380px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+.auth-card h3 {
+  color: #182848;
+}
+
+.auth-card a {
+  color: #4b6cb7;
+  text-decoration: none;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+.alert {
+  border-radius: 10px;
+}
